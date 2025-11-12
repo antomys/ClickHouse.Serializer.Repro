@@ -1,0 +1,1 @@
+rootProject.name = "ClickHouse.Serializer.Repro"
