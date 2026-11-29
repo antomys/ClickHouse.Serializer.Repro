@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" alt="ClickHouse.Serializer.Repro icon" width="120"></p>
+
 # ClickHouse.Serializer.Repro
 
 Minimal reproduction project for the serialization done by the **ClickHouse Flink connector** (`flink-connector-clickhouse-1.17`, version 0.1.1).
